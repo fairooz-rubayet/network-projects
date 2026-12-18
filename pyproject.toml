@@ -9,7 +9,7 @@ description = "DNSentinel: DNS zone-file security auditor (SPF, DMARC, DNSSEC po
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
-authors = [{ name = "jayemabu-spec" }]
+authors = [{ name = "fairooz-rubayet" }]
 keywords = ["security", "defensive", "auditing"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -27,8 +27,8 @@ test = ["pytest>=7.0"]
 dnsentinel = "dnsentinel.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/jayemabu-spec/dnsentinel-dns-security"
-Repository = "https://github.com/jayemabu-spec/dnsentinel-dns-security"
+Homepage = "https://github.com/fairooz-rubayet/dnsentinel-dns-security"
+Repository = "https://github.com/fairooz-rubayet/dnsentinel-dns-security"
 
 [tool.setuptools.packages.find]
 where = ["src"]
