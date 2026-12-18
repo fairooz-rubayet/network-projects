@@ -1,6 +1,6 @@
 # Sentinel
 
-[![CI](https://github.com/jayemabu-spec/sentinel-log-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/jayemabu-spec/sentinel-log-analyzer/actions/workflows/ci.yml)
+[![CI](https://github.com/fairooz-rubayet/sentinel-log-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/fairooz-rubayet/sentinel-log-analyzer/actions/workflows/ci.yml)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -13,7 +13,7 @@ rapid IP changes, and sensitive sudo commands. Text or JSON reports.
 ## Quick start
 
 ```bash
-git clone https://github.com/jayemabu-spec/sentinel-log-analyzer.git
+git clone https://github.com/fairooz-rubayet/sentinel-log-analyzer.git
 cd sentinel-log-analyzer
 pip install -e ".[test]"
 
