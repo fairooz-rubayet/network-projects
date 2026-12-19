@@ -28,7 +28,7 @@ class SPFRecord:
         return any(m == "?all" for m in self.mechanisms)
 
     def has_all_mechanism(self) -> bool:
-        """Indicates explicit ip4/ip6 or 'all' — presence of ~all/-all/?all is checked separately."""
+        """Indicates explicit ip4/ip6 or 'all', presence of ~all/-all/?all is checked separately."""
         return any(m.startswith("ip4:") or m.startswith("ip6:") for m in self.mechanisms)
 
 

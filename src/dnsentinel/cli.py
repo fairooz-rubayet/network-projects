@@ -67,7 +67,7 @@ def _cmd_audit(args: argparse.Namespace) -> int:
     if result.spf:
         print(f"SPF:    {result.spf.raw}")
         if result.spf.is_neutral_or_none():
-            print("  ! Neutral/permissive policy — consider tightening")
+            print("  ! Neutral/permissive policy, consider tightening")
         if result.spf.mechanisms:
             print(f"  Mechanisms: {', '.join(result.spf.mechanisms)}")
 
@@ -76,7 +76,7 @@ def _cmd_audit(args: argparse.Namespace) -> int:
         pol = result.dmarc.enforcement_policy()
         print(f"  Policy: {pol}")
         if pol == "none":
-            print("  ! Policy is 'none' — upgrade to 'quarantine' or 'reject'")
+            print("  ! Policy is 'none', upgrade to 'quarantine' or 'reject'")
 
     if result.wildcards:
         for wc in result.wildcards:
