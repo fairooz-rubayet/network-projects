@@ -4,7 +4,7 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**Security log analysis for auth logs** — parses Linux syslog auth lines
+**Security log analysis for auth logs**, parses Linux syslog auth lines
 (SSH failures/successes, sudo commands, user creation, `su`) and JSON log
 lines into normalised events, then runs deterministic sliding-window
 detectors for brute force, credential stuffing, success-after-failures,
@@ -100,7 +100,7 @@ window edges), and the CLI demo/file analysis with JSON output.
 - Detectors are statistical tripwires, not attribution: shared NAT IPs
   and legitimate distributed logins can false-positive. Tune thresholds
   per environment (`--window`/`--threshold` are detector parameters in
-  code; CLI exposes year only today — see detectors API).
+  code; CLI exposes year only today, see detectors API).
 - No live tailing/following mode, no GeoIP, no user-allowlisting.
 - Year assumption for syslog timestamps must be set correctly for
   multi-year archives (relative windows still work within one file).
