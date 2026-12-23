@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netscope"
+version = "0.1.0"
+description = "NetScope: offline network protocol analyzer for PCAP files (Ethernet/IPv4/IPv6/TCP/UDP/DNS/HTTP) with filters, statistics and JSON reports"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "fairooz-rubayet" }]
+keywords = ["networking", "pcap", "packet-analyzer", "wireshark", "dns", "http", "protocol-analysis"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+live = ["scapy>=2.5"]
+
+[project.scripts]
+netscope = "netscope.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/fairooz-rubayet/netscope-network-protocol-analyzer"
+Repository = "https://github.com/fairooz-rubayet/netscope-network-protocol-analyzer"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
