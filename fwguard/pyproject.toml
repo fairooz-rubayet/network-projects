@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fwguard"
+version = "0.1.0"
+description = "FWGuard: firewall rule parser, first-match packet evaluator, shadowed-rule detection and permissive-rule auditing"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "fairooz-rubayet" }]
+keywords = ["security", "defensive", "auditing"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.scripts]
+fwguard = "fwguard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/fairooz-rubayet/fwguard-firewall-analyzer"
+Repository = "https://github.com/fairooz-rubayet/fwguard-firewall-analyzer"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
